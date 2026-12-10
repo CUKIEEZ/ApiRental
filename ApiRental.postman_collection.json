@@ -1,0 +1,498 @@
+{
+  "info": {
+    "name": "API Rental Kendaraan",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:3000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Kendaraan",
+      "item": [
+        {
+          "name": "GET semua kendaraan",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/kendaraan",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "kendaraan"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET kendaraan by id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/kendaraan/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "kendaraan",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST tambah kendaraan",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/kendaraan",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "kendaraan"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"plat_nomor\": \"F 7777 XY\",\n  \"merk\": \"Suzuki\",\n  \"tipe\": \"Ertiga\",\n  \"tahun\": 2023,\n  \"warna\": \"Silver\",\n  \"harga_per_hari\": 380000,\n  \"status\": \"tersedia\",\n  \"id_jenis\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "PUT ubah kendaraan (ganti ID sesuai data baru)",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/kendaraan/5",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "kendaraan",
+                "5"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"plat_nomor\": \"F 7777 XY\",\n  \"merk\": \"Suzuki\",\n  \"tipe\": \"Ertiga\",\n  \"tahun\": 2023,\n  \"warna\": \"Hitam\",\n  \"harga_per_hari\": 400000,\n  \"status\": \"tersedia\",\n  \"id_jenis\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "DELETE hapus kendaraan (ganti ID sesuai data baru)",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/kendaraan/5",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "kendaraan",
+                "5"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Pelanggan",
+      "item": [
+        {
+          "name": "GET semua pelanggan",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/pelanggan",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "pelanggan"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET pelanggan by id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/pelanggan/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "pelanggan",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST tambah pelanggan",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/pelanggan",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "pelanggan"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nik\": \"3202030303970003\",\n  \"nama\": \"Budi Santoso\",\n  \"no_sim\": \"SIM-A-111222\",\n  \"alamat\": \"Pelabuhanratu\",\n  \"telepon\": \"081300001111\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "PUT ubah pelanggan (ganti ID sesuai data baru)",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/pelanggan/5",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "pelanggan",
+                "5"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nik\": \"3202030303970003\",\n  \"nama\": \"Budi Santoso Putra\",\n  \"no_sim\": \"SIM-A-111222\",\n  \"alamat\": \"Pelabuhanratu\",\n  \"telepon\": \"081300002222\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "DELETE hapus pelanggan (ganti ID sesuai data baru)",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/pelanggan/5",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "pelanggan",
+                "5"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sewa",
+      "item": [
+        {
+          "name": "GET semua sewa",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/sewa",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "sewa"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET sewa by id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/sewa/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "sewa",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST tambah sewa",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/sewa",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "sewa"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id_pelanggan\": 1,\n  \"id_kendaraan\": 2,\n  \"id_petugas\": 1,\n  \"tgl_sewa\": \"2026-12-15\",\n  \"tgl_kembali\": \"2026-12-18\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "PUT ubah sewa (ganti ID sesuai data baru)",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/sewa/5",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "sewa",
+                "5"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id_pelanggan\": 1,\n  \"id_kendaraan\": 2,\n  \"id_petugas\": 1,\n  \"tgl_sewa\": \"2026-12-15\",\n  \"tgl_kembali\": \"2026-12-19\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "DELETE hapus sewa (ganti ID sesuai data baru)",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/sewa/5",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "sewa",
+                "5"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Pembayaran",
+      "item": [
+        {
+          "name": "GET semua pembayaran",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/pembayaran",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "pembayaran"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET pembayaran by id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/pembayaran/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "pembayaran",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST tambah pembayaran",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/pembayaran",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "pembayaran"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id_sewa\": 1,\n  \"tgl_bayar\": \"2026-12-15\",\n  \"jumlah_bayar\": 100000,\n  \"metode\": \"qris\",\n  \"keterangan\": \"DP\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "PUT ubah pembayaran (ganti ID sesuai data baru)",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/pembayaran/5",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "pembayaran",
+                "5"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id_sewa\": 1,\n  \"tgl_bayar\": \"2026-12-15\",\n  \"jumlah_bayar\": 150000,\n  \"metode\": \"qris\",\n  \"keterangan\": \"DP ditambah\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "DELETE hapus pembayaran (ganti ID sesuai data baru)",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/pembayaran/5",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "pembayaran",
+                "5"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
